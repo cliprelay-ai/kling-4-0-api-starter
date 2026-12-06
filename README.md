@@ -100,3 +100,9 @@ A polling timeout, interrupted download or expired link does not establish gener
 - [Nano Banana Pro](https://cliprelayai.com/models/nano-banana-pro)
 - [Price calculator](https://cliprelayai.com/calculator)
 - [Service status](https://cliprelayai.com/status)
+
+## Related ClipRelay Repositories
+
+[ClipRelay AI](https://cliprelayai.com) · [GitHub organization](https://github.com/cliprelay-ai)
+
+[Remote MCP](https://github.com/cliprelay-ai/cliprelay-ai-mcp) · [Brand knowledge base](https://github.com/cliprelay-ai/brand-knowledge-base) · [Seedance 2.5](https://github.com/cliprelay-ai/seedance-2-5-api-starter) · [Claude Code](https://github.com/cliprelay-ai/claude-code-gateway-setup) · [ComfyUI](https://github.com/cliprelay-ai/cliprelay-comfyui-nodes) · [n8n](https://github.com/cliprelay-ai/n8n-ai-video-workflows)
